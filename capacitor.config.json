@@ -1,5 +1,8 @@
 {
   "appId": "com.hazi998.exrate",
   "appName": "ExRate",
-  "webDir": "www"
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
 }
